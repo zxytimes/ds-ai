@@ -1,0 +1,22 @@
+# Python environments
+.venv/
+venv/
+.conda/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.jupyter-config/
+.jupyter-data/
+.jupyter-runtime/
+
+# Local configuration and secrets
+.env
+
+# Data/model artifacts (keep intentional samples with git add -f)
+data/raw/
+models/
+artifacts/

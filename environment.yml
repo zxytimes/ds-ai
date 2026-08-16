@@ -1,0 +1,26 @@
+name: ds-science
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy
+      - pandas
+      - scipy
+      - scikit-learn
+      - statsmodels
+      - matplotlib
+      - seaborn
+      - plotly
+      - jupyterlab
+      - ipykernel
+      - openpyxl
+      - pyarrow
+      - xgboost
+      - joblib
+      - tqdm
+      - requests
+      - python-dotenv
+      - pytest
+      - ruff
